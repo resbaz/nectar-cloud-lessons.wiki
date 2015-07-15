@@ -31,23 +31,29 @@ Multiple Choice Questions, race to see which group can answer them first:
   * Provide definitions (in diagram form) for what Project, Compute and Orchestration mean, what do these three things have to do with being an operating system?  How would you compare them with the operating system you are used to working with be that windows, apple or mobile OS?
   * Bonus points for anyone who can explain what 'Orchestration' and 'Allocations' mean.
   * Double bonus points for the group who can find out how to get help, i.e. submit a support ticket!
+  * Triple bonus point for anyone who can figure out how to join your operating systems together to share your resources.
 
-The first team captain you can come up to me and provide answers will get a prize for their team.
+The first team captain who can come up to me and provide the most answers will get a prize for their team.  
 
 # Lesson #
+Note to trainer:  the instructor should now provide a brief presentation (slides or whiteboard) to explain what the following terms mean (naturally, the trainer should draw from the examples which the team have just provided to instruct).
+
 Ok as you all have discovered ResOS is an operating system which is like three operating systems wrapped in one:
-  * your laptop operating system, 
-  * your mobile operating system and 
-  * the operating system you would discover on an ATM (aka Cashpoint), kinda.
+  * "Compute" is like a mobile operating system, it is a place you can go and launch different apps and tools just like you might go to the iPhone app store and launch apps.
+  * "Object store" is like your laptop operating system it is where you can put all your files and store the data which your apps can use when they are launched via "compute"
+
+Based on this knowledge you should be able to use these two tabs (compute, object store) to:
+  * a.) launch an app, like a website or software tool.
+  * b.) load data files onto your ResOS for your apps to use.
+
+So, let's do it!  
+In groups, I want you to follow the tick lists I've provided to achieve these tasks.
+But, let's slit up, half of the teams we want to "launch an app" the other half we want you to "upload data".
+
 
 ## Task B ##
 
 Ok, now that you are in your groups and have picked the persona of your group: 
-You are now going to compete with one another to see who can use this new operating system (ResOS) to do achieve two things.
-
-  * a.) build a website to host your research project on ResOS and talk about it to the wider world.
-  * b.) launch an app on a shared ResOS server so you can conduct experiments and share results with fellow researchers.
-  * c.) create a data store for you to upload your data and share it with your website and the apps you use to do experiments.
 
 ### Solve ###
 Group A: Launch a website 
