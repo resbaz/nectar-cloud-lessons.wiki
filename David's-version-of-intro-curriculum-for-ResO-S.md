@@ -48,20 +48,30 @@ Based on this knowledge you should be able to use these two tabs (compute, objec
 
 So, let's do it!  
 In groups, I want you to follow the tick lists I've provided to achieve these tasks.
-But, let's slit up, half of the teams we want to "launch an app" the other half we want you to "upload data".
+But, let's split up, half of the teams we want to "launch an app" the other half we want you to "upload data".
 
 
 ## Task B ##
+Each of you are going to have to teach the other team how to do the task I assign you.  So those of you doing task (i) will be teaching those who are doing task (ii). etc.
+  * task i: 
+  * task ii:
 
-Ok, now that you are in your groups and have picked the persona of your group: 
+If there is an advanced group then you can take on task iii: how ResOS handles security like an ATM machine...
 
-### Solve ###
-Group A: Launch a website 
+### Task C ###
+Security Groups and Key Pairs
+  * understanding projects is like understanding having multiple computer which you can control from one place (a data centre!)
   * 
 
-Group B: Launch an App
+#NOTES#
+Challenge > Task > Solve => Summarise via lesson
 
-Group C: Create a Data Store
+How can we weave a narrative for each persona throughout this so the story is about a researcher achieving something for their research project.
 
+Other notes to compile:
+  * iamges vs snapshots
+  * disk image
+  * copy H/D
+  * delete vs destroy
+  * 
 
-Challenge > Task > Solve (Lesson)
