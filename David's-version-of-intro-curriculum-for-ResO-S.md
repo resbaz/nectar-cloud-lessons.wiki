@@ -15,9 +15,9 @@ NB "ResOS" is a pretend operating system, however we have made up this metaphor 
 
 Ok, let's get you started.  
 
-= Challenge no.1 = 
+=Challenge no.1= 
 
-== Task A ==
+==Task A==
 Get yourself into groups of 3-4 people. 
 
 Each group should pick one of the four personas:
@@ -26,7 +26,7 @@ Each group should pick one of the four personas:
   * Foo the bar...
   * etc.
 
-=== Solve ===
+===Solve===
 Multiple Choice Questions, race to see which group can answer them first:
   * Provide definitions (in diagram form) for what Project, Compute and Orchestration mean, what do these three things have to do with being an operating system?  How would you compare them with the operating system you are used to working with be that windows, apple or mobile OS?
   * Bonus points for anyone who can explain what 'Orchestration' and 'Allocations' mean.
@@ -34,13 +34,13 @@ Multiple Choice Questions, race to see which group can answer them first:
 
 The first team captain you can come up to me and provide answers will get a prize for their team.
 
-= Lesson = 
+=Lesson= 
 Ok as you all have discovered ResOS is an operating system which is like three operating systems wrapped in one:
   * your laptop operating system, 
   * your mobile operating system and 
   * the operating system you would discover on an ATM (aka Cashpoint), kinda.
 
-== Task B ==
+==Task B==
 
 Ok, now that you are in your groups and have picked the persona of your group: 
 You are now going to compete with one another to see who can use this new operating system (ResOS) to do achieve two things.
@@ -49,7 +49,7 @@ You are now going to compete with one another to see who can use this new operat
   * b.) launch an app on a shared ResOS server so you can conduct experiments and share results with fellow researchers.
   * c.) create a data store for you to upload your data and share it with your website and the apps you use to do experiments.
 
-=== Solve ===
+===Solve===
 Group A: Launch a website 
   * 
 
